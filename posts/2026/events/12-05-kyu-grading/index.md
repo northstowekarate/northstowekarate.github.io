@@ -37,7 +37,7 @@ Belts and certificates will be awarded after the grading, during regularly train
 
 ## Readiness
 
-* Wear your dogi (uniform)
+* You must have wear a plain white karate dogi
 * Have active membership/license - please check your license is in date, if it's expired, you must reapply before the grading
   * If you have applied and not yet received your license, you will still be able to grade
 * Have confirmation from the club instructor you are ready - readiness assessment will be done 1-3 weeks before the grading.
