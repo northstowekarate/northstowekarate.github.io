@@ -28,7 +28,7 @@ For details on upcoming gradings and how to prepare, speak to your instructor or
     <tbody>
         <tr>
             <td>Kyu Grade</td>
-            <td>Approximately 3 months between gradings</td>
+            <td>Approximately 3 months between gradings with regular attendance</td>
             <td>N/A</td>
             <td>Branch/Group Dojo</td>
         </tr>
@@ -94,6 +94,8 @@ For details on upcoming gradings and how to prepare, speak to your instructor or
         </tr>
     </tbody>
 </table>
+
+Note that these are minimum requirements and do not automatically mean you are ready to grade for the next level.
 
 In addition, you can view the [requirements for JKA Qualifications](/static/List-of-the-requirements-for-qualification-test-examinee.pdf) in PDF format.
 
