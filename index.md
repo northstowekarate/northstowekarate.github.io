@@ -1,6 +1,6 @@
 ---
 layout: base.njk
-title: "Karate Classes in Northstowe & Cambridge | Kids, Adults & Families"
+title: "Karate in Northstowe & Cambridge | Kids, Adults & Families"
 description: "Join Northstowe Karate Club for Karate classes in Northstowe, Cambridge. Perfect for kids (8+), families, and adults. Build confidence, fitness, and focus"
 date: "git Last Modified"
 priority: 1.0

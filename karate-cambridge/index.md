@@ -1,6 +1,6 @@
 ---
 layout: base.njk
-title: "Karate Cambridge | Northstowe Karate Club - Classes Near Cambridge"
+title: "Northstowe Karate Club - Classes Near Cambridge"
 description: "Karate classes near Cambridge — kids, adults and families. Serving Northstowe, Longstanton, Oakington, Histon and Cottenham. Free trial class."
 date: "git Last Modified"
 priority: 0.8
