@@ -75,7 +75,7 @@ Want more detail? Read our [What to expect](/training/what-to-expect/) guide and
 
 ## Contact
 
-You can contact us via email at <a href="mailto:info@northstowekarate.com">info@northstowekarate.com</a>. For alternative contact details see our [Contact Us](/contact) page.
+You can contact us via email at <a href="mailto:info@northstowekarate.com">info@northstowekarate.com</a>. For alternative contact details see our [Contact Us](/contact/) page.
 
 Click below to book a free trial.
 
