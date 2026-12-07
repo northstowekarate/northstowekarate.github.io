@@ -154,7 +154,7 @@ headerContent: |
     </ul>
     <div class="text-center">
       <a href="/lesson-booking/" class="btn btn-brown btn-lg mb-3 px-4">Book a free trial class</a>
-      <p class="small text-muted mb-0">First lesson free • DBS-checked <a href="/instructors">instructors</a> • Age 8+</p>
+      <p class="small text-muted mb-0">First lesson free • DBS-checked <a href="/instructors/">instructors</a> • Age 8+</p>
     </div>
   </div>
 </div>
@@ -163,7 +163,7 @@ headerContent: |
   <div class="card-body">
     <h3 class="h5">For parents ✅</h3>
     <ul class="mb-0">
-      <li><strong>Safe &amp; supervised:</strong> Safeguarding is a priority at Northstowe Karate Club. All <a href="/instructors">instructors</a> are DBS-checked, and we follow safeguarding good practice.</li>
+      <li><strong>Safe &amp; supervised:</strong> Safeguarding is a priority at Northstowe Karate Club. All <a href="/instructors/">instructors</a> are DBS-checked, and we follow safeguarding good practice.</li>
       <li><strong>Age-appropriate classes:</strong> Suitable for ages 8+, beginners welcome — no uniform required for the first lesson.</li>
       <li><strong>Progress &amp; reward:</strong> Structured belt gradings help build focus, resilience, and self-esteem.</li>
       <li><strong>Confidence:</strong> Many of our students start out shy or unsure — we help them grow in confidence week by week.</li>
@@ -238,7 +238,7 @@ We’re proud of the positive experiences our students and their families share.
 
 ## Chief Instructor
 
-Simon Apen-Sadler is the Chief Instructor of Northstowe Karate Club. He is a 4th Dan black belt, with over 25 years experience and has an enhanced DBS check. Affiliated with the Japan Karate Association (JKA) and JSKE. You can find out more on our [instructors page](/instructors).
+Simon Apen-Sadler is the Chief Instructor of Northstowe Karate Club. He is a 4th Dan black belt, with over 25 years experience and has an enhanced DBS check. Affiliated with the Japan Karate Association (JKA) and JSKE. You can find out more on our [instructors page](/instructors/).
 
 ## Still have questions?
 
