@@ -44,7 +44,7 @@ At Northstowe Karate Club, our lessons start with a warm-up, followed by a combi
 
 ## Venue & Directions
 
-Training is at the Unity Centre, Northstowe (CB24 1FD) — less than 30 mins drive from Cambridge. <a href="https://maps.app.goo.gl/wXcMAGknwyPFEgMp6" target="_blank">Open map</a>.
+Training is at the Unity Centre, Northstowe (CB24 1FD) — less than 30 mins drive from Cambridge. <a href="https://maps.app.goo.gl/wXcMAGknwyPFEgMp6" rel="noopener" target="_blank">Open map</a>.
 
 ### Parking & accessibility
 
