@@ -14,6 +14,87 @@ Gradings are held regularly throughout the year. Instructors provide support and
 
 For details on upcoming gradings and how to prepare, speak to your instructor or check our club communications.
 
+## Grading Requirements
+
+<table class="table table-bordered table-striped">
+    <thead>
+        <tr>
+            <th>Grade</th>
+            <th>Min Experience</th>
+            <th>Age</th>
+            <th>Testing Location</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Kyu Grade</td>
+            <td>Approximately 3 months between gradings</td>
+            <td>N/A</td>
+            <td>Branch/Group Dojo</td>
+        </tr>
+        <tr>
+            <td>1 Dan</td>
+            <td>1 Year. Cannot take shodan on same day as attaining first Kyu</td>
+            <td>N/A</td>
+            <td>Prefectural HQ or Branch dojo or group, with permission of Tokyo JKA HQ</td>
+        </tr>
+        <tr>
+            <td>2 Dan</td>
+            <td>1 year at 1 Dan Rank</td>
+            <td></td>
+            <td>National (Prefectural) HQ or Regional HQ, with permission of Tokyo JKA HQ</td>
+        </tr>
+        <tr>
+            <td>3 Dan</td>
+            <td>2 years at 2 Dan rank</td>
+            <td>18</td>
+            <td>National (Prefectural) HQ or Regional HQ, with permission of Tokyo JKA HQ</td>
+        </tr>
+        <tr>
+            <td>4 Dan</td>
+            <td>3 years at 3 Dan rank</td>
+            <td></td>
+            <td>Tokyo JKA HQ or Regional HQ, with permission of Tokyo JKA HQ</td>
+        </tr>
+        <tr>
+            <td>5 Dan</td>
+            <td>4 years at 4 Dan rank</td>
+            <td></td>
+            <td>Tokyo JKA HQ or Regional HQ, with permission of Tokyo JKA HQ</td>
+        </tr>
+        <tr>
+            <td>6 Dan</td>
+            <td>6 years at 5 Dan rank</td>
+            <td></td>
+            <td>Tokyo JKA HQ</td>
+        </tr>
+        <tr>
+            <td>7 Dan</td>
+            <td>7 years at 6 Dan rank</td>
+            <td>50+ years</td>
+            <td>Spring camp in JKA HQ or Autumun camp in JKA HQ or Funakoshi Gichin Cup world championships</td>
+        </tr>
+        <tr>
+            <td>8 Dan</td>
+            <td>7 years at 7 Dan rank</td>
+            <td>60+ years</td>
+            <td>Upon recommendation by Instructor Committee</td>
+        </tr>
+        <tr>
+            <td>9 Dan</td>
+            <td>8 years at 8 Dan rank</td>
+            <td></td>
+            <td>Upon recommendation by Instructor Committee</td>
+        </tr>
+        <tr>
+            <td>10 Dan</td>
+            <td>9 years at 9 Dan rank</td>
+            <td></td>
+            <td>Upon recommendation by Instructor Committee</td>
+        </tr>
+    </tbody>
+</table>
+
 In addition, you can view the [requirements for JKA Qualifications](/static/List-of-the-requirements-for-qualification-test-examinee.pdf) in PDF format.
 
 ## JSKE Kyu Grading Syllabus
