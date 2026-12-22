@@ -610,6 +610,166 @@
     "type": "lesson"
   },
   {
+    "id": "Northstowe Karate Training",
+    "datetime": "2027-01-06T18:30:00",
+    "endDatetime": "2027-01-06T20:00:00",
+    "label": "Training",
+    "location": "The Unity Centre",
+    "locationLink": "#location-unity-centre",
+    "notes": "",
+    "type": "lesson"
+  },
+  {
+    "id": "Northstowe Karate Training",
+    "datetime": "2027-01-10T14:30:00",
+    "endDatetime": "2027-01-10T16:00:00",
+    "label": "Training",
+    "location": "The Unity Centre",
+    "locationLink": "#location-unity-centre",
+    "notes": "",
+    "type": "lesson"
+  },
+  {
+    "id": "Northstowe Karate Training",
+    "datetime": "2027-01-13T18:30:00",
+    "endDatetime": "2027-01-13T20:00:00",
+    "label": "Training",
+    "location": "The Unity Centre",
+    "locationLink": "#location-unity-centre",
+    "notes": "",
+    "type": "lesson"
+  },
+  {
+    "id": "Northstowe Karate Training",
+    "datetime": "2027-01-17T14:30:00",
+    "endDatetime": "2027-01-17T16:00:00",
+    "label": "Training",
+    "location": "The Unity Centre",
+    "locationLink": "#location-unity-centre",
+    "notes": "",
+    "type": "lesson"
+  },
+  {
+    "id": "Northstowe Karate Training",
+    "datetime": "2027-01-20T18:30:00",
+    "endDatetime": "2027-01-20T20:00:00",
+    "label": "Training",
+    "location": "The Unity Centre",
+    "locationLink": "#location-unity-centre",
+    "notes": "",
+    "type": "lesson"
+  },
+  {
+    "id": "Northstowe Karate Training",
+    "datetime": "2027-01-24T14:30:00",
+    "endDatetime": "2027-01-24T16:00:00",
+    "label": "Training",
+    "location": "The Unity Centre",
+    "locationLink": "#location-unity-centre",
+    "notes": "",
+    "type": "lesson"
+  },
+  {
+    "id": "Northstowe Karate Training",
+    "datetime": "2027-01-27T18:30:00",
+    "endDatetime": "2027-01-27T20:00:00",
+    "label": "Training",
+    "location": "The Unity Centre",
+    "locationLink": "#location-unity-centre",
+    "notes": "",
+    "type": "lesson"
+  },
+  {
+    "id": "Northstowe Karate Training",
+    "datetime": "2027-01-31T14:30:00",
+    "endDatetime": "2027-01-31T16:00:00",
+    "label": "Training",
+    "location": "The Unity Centre",
+    "locationLink": "#location-unity-centre",
+    "notes": "",
+    "type": "lesson"
+  },
+  {
+    "id": "Northstowe Karate Training",
+    "datetime": "2027-02-03T18:30:00",
+    "endDatetime": "2027-02-03T20:00:00",
+    "label": "Training",
+    "location": "The Unity Centre",
+    "locationLink": "#location-unity-centre",
+    "notes": "",
+    "type": "lesson"
+  },
+  {
+    "id": "Northstowe Karate Training",
+    "datetime": "2027-02-07T14:30:00",
+    "endDatetime": "2027-02-07T16:00:00",
+    "label": "Training",
+    "location": "The Unity Centre",
+    "locationLink": "#location-unity-centre",
+    "notes": "",
+    "type": "lesson"
+  },
+  {
+    "id": "Northstowe Karate Training",
+    "datetime": "2027-02-10T18:30:00",
+    "endDatetime": "2027-02-10T20:00:00",
+    "label": "Training",
+    "location": "The Unity Centre",
+    "locationLink": "#location-unity-centre",
+    "notes": "",
+    "type": "lesson"
+  },
+  {
+    "id": "Northstowe Karate Training",
+    "datetime": "2027-02-14T14:30:00",
+    "endDatetime": "2027-02-14T16:00:00",
+    "label": "Training",
+    "location": "The Unity Centre",
+    "locationLink": "#location-unity-centre",
+    "notes": "",
+    "type": "lesson"
+  },
+  {
+    "id": "Northstowe Karate Training",
+    "datetime": "2027-02-17T18:30:00",
+    "endDatetime": "2027-02-17T20:00:00",
+    "label": "Training",
+    "location": "The Unity Centre",
+    "locationLink": "#location-unity-centre",
+    "notes": "",
+    "type": "lesson"
+  },
+  {
+    "id": "Northstowe Karate Training",
+    "datetime": "2027-02-21T14:30:00",
+    "endDatetime": "2027-02-21T16:00:00",
+    "label": "Training",
+    "location": "The Unity Centre",
+    "locationLink": "#location-unity-centre",
+    "notes": "",
+    "type": "lesson"
+  },
+  {
+    "id": "Northstowe Karate Training",
+    "datetime": "2027-02-24T18:30:00",
+    "endDatetime": "2027-02-24T20:00:00",
+    "label": "Training",
+    "location": "The Unity Centre",
+    "locationLink": "#location-unity-centre",
+    "notes": "",
+    "type": "lesson"
+  },
+  {
+    "id": "Northstowe Karate Training",
+    "datetime": "2027-02-28T14:30:00",
+    "endDatetime": "2027-02-28T16:00:00",
+    "label": "Training",
+    "location": "The Unity Centre",
+    "locationLink": "#location-unity-centre",
+    "notes": "",
+    "type": "lesson"
+  },
+  {
     "id": "5th JSKE Spring Course - 2026-03-14",
     "datetime": "2026-03-14T11:00:00",
     "endDatetime": "2026-03-14T15:30:00",
@@ -680,5 +840,15 @@
     "type": "grading",
     "highlight": true,
     "eventLink": "/posts/2026/events/12-05-kyu-grading/"
+  },
+  {
+    "id": "JKA WF England Spring Course with Sensei Kawasoe with Dan grading",
+    "datetime": "2027-03-21T",
+    "label": "JKA WF England Spring Course with Sensei Kawasoe and Dan Grading",
+    "location": "Chesterton Sports Centre (Cambridge)",
+    "notes": "This is a fantastic opportunity for <em>all grades</em> to train with Kawasoe sensei, 9th Dan.",
+    "type": "event",
+    "highlight": true,
+    "locationLink": "https://maps.app.goo.gl/QhYZ8URRWnFEMct87",
   }
 ]
