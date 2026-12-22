@@ -850,5 +850,34 @@
     "type": "event",
     "highlight": true,
     "locationLink": "https://maps.app.goo.gl/QhYZ8URRWnFEMct87"
+  },
+  {
+    "id": "JK WF England Spring Camp - 2027-05-07",
+    "datetime": "2027-05-07",
+    "endDatetime": "2027-05-09",
+    "label": "JKA WF England Spring Camp 2027",
+    "location": "Windsor Leisure Centre",
+    "locationLink": "https://maps.app.goo.gl/gaCfrptYV93ivfce8",
+    "notes": "3 day training camp in Windsor with Oishi Sensei (Shuseki Shihan) JKA Chief Instructor, 10th Dan and Kawasoe Sensei, 9th Dan. This is another excellent opportunity to train with senior instructors. It's primarily aimed at brown belt and above but lower grades can also attend.",
+    "type": "gasshuku",
+    "highlight": true
+  },
+  {
+    "id": "JKA WF England National Championships - Hatfield",
+    "datetime": "2027-06-26",
+    "label": "JKA WF England National Championships - Hatfield",
+    "location": "Hertfordshire Sports Village",
+    "type": "event",
+    "highlight": true,
+    "locationLink": "https://share.google/mYO8Ge8hydKHxWyAy"
+  },
+  {
+    "id": "JKA WF England OPEN Championships - Cambridge University",
+    "datetime": "2027-10-11",
+    "label": "JKA WF England OPEN Championships - Cambridge University",
+    "location": "Cambridge University",
+    "notes": "",
+    "type": "event",
+    "highlight": true
   }
 ]
